@@ -1,0 +1,32 @@
+.admin-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; flex-wrap: wrap; gap: 12px; }
+.admin-title { font-size: 28px; }
+
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 32px; }
+.stat-card { padding: 20px; }
+.stat-label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); font-weight: 700; }
+.stat-value { font-family: var(--font-display); font-size: 36px; color: var(--gold); margin-top: 6px; }
+
+.admin-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius-md); }
+.admin-table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 640px; }
+.admin-table th { text-align: left; padding: 12px 16px; background: var(--bg-panel-raised); color: var(--text-muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
+.admin-table td { padding: 12px 16px; border-top: 1px solid var(--line); }
+.admin-table tr:hover td { background: var(--bg-panel); }
+
+.pill { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 700; }
+.pill-now { background: rgba(47,191,113,0.15); color: var(--seat-available); }
+.pill-soon { background: rgba(196,41,59,0.15); color: #ff8a97; }
+.pill-ended { background: var(--bg-elevated); color: var(--text-faint); }
+.pill-confirmed { background: rgba(47,191,113,0.15); color: var(--seat-available); }
+.pill-pending { background: rgba(232,184,75,0.15); color: var(--gold); }
+.pill-cancelled, .pill-expired, .pill-refunded { background: var(--bg-elevated); color: var(--text-faint); }
+
+.modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.6); display: flex; align-items: center; justify-content: center; z-index: 100; padding: 20px; }
+.modal-card { background: var(--bg-panel); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 28px; width: 100%; max-width: 520px; max-height: 88vh; overflow-y: auto; }
+.modal-title { font-size: 20px; margin-bottom: 18px; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+.form-grid .field-full { grid-column: 1 / -1; }
+.modal-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 24px; }
+
+.icon-btn { background: none; border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 6px 10px; color: var(--text-muted); font-size: 12.5px; font-weight: 600; }
+.icon-btn:hover { color: var(--gold); border-color: var(--gold-dim); }
+.icon-btn.danger:hover { color: #ff8a97; border-color: var(--crimson-dim); }
