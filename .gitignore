@@ -8,8 +8,13 @@
 **/*.class
 **/*.jar
 
-# Environment & Secret files
+# Environment & secrets
 **/.env
 **/.env.local
+**/.env.development
+**/.env.production
+**/.env.*.local
+
+# OS files
 .DS_Store
 Thumbs.db
